@@ -21,9 +21,10 @@ In this exercise we will practice the following skills
 
 
 ## Step 1 - Exam page
-- Create a page with list of questions and 4 possible answers under each question
+- Create a page with list of 3 questions and 4 possible answers under each question
 - Using CSS make sure that each question caption is in Segoe UI font, dark blue with light blue background and bottom blue border
 - Each possible answer should be without bullets, but with border with round conrers
 - Make sure each possible answer gets a darker background when hovering over it
 - Challange - make the cursor change into "hand" when the mouse is ober the option. Consult W3Schools to learn how
+- Decorate one 
 
