@@ -26,5 +26,22 @@ In this exercise we will practice the following skills
 - Each possible answer should be without bullets, but with border with round conrers
 - Make sure each possible answer gets a darker background when hovering over it
 - Challange - make the cursor change into "hand" when the mouse is ober the option. Consult W3Schools to learn how
-- Decorate one 
+- Decorate one of the options with a "selected" class and add specific style for selected options
+
+## Step 2 - Question Editor
+- Create a page for exam authors, so they can enter a new question
+- Add a text filed for the caption
+- Add 4 text fields, one for each possible answer
+- Add one numeric field to enter the index of the correct answer
+- Callange - make sure the numeric field is limited to values between 1 and 4
+- Add some styling to the form so that it has a special presentation for when one of the inputs gets focus
+
+## Step 3 - Scoreboard
+- Present a table with list of studens and their score
+- The table should have 3 columns: Name, Score and number of correct questions
+- The name column should present the name of the students, along with their profile picture in circle
+- The score column should be painted green for students with score over 90 and in red for scores below 60
+
+
+
 
