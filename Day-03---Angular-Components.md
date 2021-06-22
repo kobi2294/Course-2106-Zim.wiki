@@ -1,9 +1,10 @@
-## Day 3 - Angular CLI, App structure and Components
+## Day 03 - Angular CLI, App structure and Components
 ### Projects:
 |     |     |
 | --- | --- |
 | [Hello Angular](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2003/hello-angular) | First introduction to Angular |
-| [Ex 3 solution](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2003/ex3-solution)
+| [Ex 3 solution](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2003/ex3-solution) | Solution to exercise 3 |
+| [Notepad App](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2003/notepad) | An angular application demonstrating more directives and custom components |
 
 ### Angular from way above
 * We talked again about SPA and the role of client application, UI Server and Data Server
