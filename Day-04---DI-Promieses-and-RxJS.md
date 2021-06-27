@@ -5,7 +5,7 @@
 | --- | --- |
 | [fun-with-di](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2004/fun-with-di) | Angular Dependency Injection | 
 | [fun-with-promises](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2004/fun-with-promises) | Introduction to promises in JS |
-| [fun-with-rxjs](https://github.com/kobi2294/Course-2105-Public/tree/main/Day%2016/fun-with-rxjs) | Introduction to Reactive Development in JS |
+| [fun-with-rxjs](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2004/fun-with-rxjs) | Introduction to Reactive Development in JS |
 
 ### Introduction to Dependency Injection 
 * We talked about the motivation to use a dependency injection infrastructure
