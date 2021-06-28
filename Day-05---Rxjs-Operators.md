@@ -3,6 +3,7 @@
 |     |     |
 | --- | --- |
 | [rxjs-colors](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2005/rxjs-colors) | Colors search engine using rxjs operators |
+| [ex4-solution](https://github.com/kobi2294/Course-2106-Zim/tree/main/Day%2005/ex4-solution) | Solution to exercise 4 |
 
 ### Introduction to `RxJS` operators
 * We talked about the concept of operators in math, strings and arrays
