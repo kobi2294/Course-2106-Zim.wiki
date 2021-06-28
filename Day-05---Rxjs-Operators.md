@@ -36,7 +36,7 @@
     * [switchAll](https://rxjs.dev/api/operators/switchAll)
     * [switchMap](https://rxjs.dev/api/operators/switchMap)
 * We have covered some combining operators
-    * [merge](https://rxjs.dev/api/index/function/distinct)
+    * [merge](https://rxjs.dev/api/index/function/merge)
     * [combineLatest](https://rxjs.dev/api/index/function/combineLatest)
 
 ### Colors Search app using rx operators
